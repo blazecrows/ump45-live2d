@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "name": {
+    "zh-CN": "UMP45（莱娅）Live2D 角色包",
+    "zh-TW": "UMP45（萊婭）Live2D 角色包",
+    "en": "UMP45 (Leva) Live2D Character Pack",
+    "ja": "UMP45（リヴァ）Live2D キャラパック",
+    "ko": "UMP45 (레바) Live2D 캐릭터 팩"
+  },
+  "description": "41-part WebGL2 Live2D character package for LangCore Live2D Studio (non-commercial fan showcase).",
+  "author": "Mobius",
+  "license": "Non-Commercial Fan Work / Personal Showcase",
+  "characters": [
+    {
+      "id": "ump45",
+      "pack": "characters/ump45/pack.json"
+    }
+  ]
+}

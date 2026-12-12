@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "id": "ump45",
+  "creator": {
+    "name": "Mobius",
+    "url": "https://github.com/blazecrows"
+  },
+  "order": 100,
+  "accent": "#D99B26",
+  "assetBase": ".",
+  "rig": "rig.json",
+  "avatar": {
+    "candidates": [
+      "avatar.png",
+      "parts/face_base.png"
+    ],
+    "badgeStyle": "portrait"
+  },
+  "render": {
+    "bangsShadow": {
+      "alpha": 0.14,
+      "offsetY": 8
+    }
+  },
+  "license": "Non-Commercial Fan Work / Personal Showcase",
+  "i18n": {
+    "zh-CN": {
+      "name": "UMP45 · 莱娅",
+      "studioTitle": "UMP45 Studio",
+      "tagline": "404 战术少女 · 41 件精模",
+      "featureHint": "高侧马尾、红边百褶裙摆动、琥珀金果冻眼、AIUEO 口型与叉腰贴合联动",
+      "keywords": "ump45 UMP45 莱娅 leva 404 少女前线 战术 马尾 眼疤 换角色 switch character"
+    },
+    "zh-TW": {
+      "name": "UMP45 · 萊婭",
+      "studioTitle": "UMP45 Studio",
+      "tagline": "404 戰術少女 · 41 件精模",
+      "featureHint": "高側馬尾、紅邊百褶裙擺動、琥珀金果凍眼、AIUEO 口型與叉腰貼合聯動",
+      "keywords": "ump45 UMP45 萊婭 leva 404 少女前線 戰術 馬尾 眼疤 換角色 switch character"
+    },
+    "en": {
+      "name": "UMP45 · Leva",
+      "studioTitle": "UMP45 Studio",
+      "tagline": "Squad 404 Tactical · 41 Parts",
+      "featureHint": "High side ponytail, pleated skirt sway, amber jelly eyes, AIUEO lip sync & hip-pose grip",
+      "keywords": "ump45 leva squad 404 girls frontline tactical ponytail amber eyes switch character"
+    },
+    "ja": {
+      "name": "UMP45・リヴァ",
+      "studioTitle": "UMP45 Studio",
+      "tagline": "404小隊 · 41パーツ",
+      "featureHint": "サイドポニーテール・プリーツスカート揺れ・琥珀色の目・AIUEOリップシンク対応",
+      "keywords": "ump45 leva リヴァ 404 ドールズフロントライン ポニーテール キャラ切替"
+    },
+    "ko": {
+      "name": "UMP45 · 레바",
+      "studioTitle": "UMP45 Studio",
+      "tagline": "404 소대 · 41파츠",
+      "featureHint": "사이드 포니테일, 주름치마 흔들림, 호박색 눈동자, AIUEO 립싱크 지원",
+      "keywords": "ump45 leva 레바 404 소녀전선 포니테일 캐릭터 전환"
+    }
+  }
+}
